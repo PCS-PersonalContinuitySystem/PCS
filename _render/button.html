@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:"Albert Sans";src:url(albert-sans.woff2) format("woff2");font-weight:100 900}
+html,body{margin:0;overflow:hidden;background:transparent}
+a{box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:10px;width:100vw;height:100vh;font-family:"Albert Sans",sans-serif;font-weight:600;text-decoration:none;letter-spacing:-.005em}
+.primary{background:#bfd29f;color:#101920}
+.secondary{background:#1f323c;color:#eef2e8;box-shadow:inset 0 -3px 0 #bfd29f}
+.star{width:11px;height:14px;fill:#f5e8d2;flex:none}
+</style></head><body><a id="b"></a><script>
+const q=new URLSearchParams(location.search),b=document.getElementById('b');
+b.className=q.get('kind');b.style.fontSize=q.get('size')+'px';
+const star='<svg class="star" viewBox="0 0 200 260"><path d="M100 0C112 83 136 114 200 130 136 146 112 177 100 260 88 177 64 146 0 130 64 114 88 83 100 0Z"/></svg>';
+b.innerHTML=(q.get('kind')==='secondary'?star:'')+'<span>'+q.get('label')+'</span>'+(q.get('arrow')?'<span>'+q.get('arrow')+'</span>':'');
+</script></body></html>
