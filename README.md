@@ -36,7 +36,11 @@ It's a free Windows app that sits between you and the AI. Your conversations, th
 
 Around that, PCS gives you a **Continuity Map** of how your saved subjects connect, **reading, notebooks, Practice and a Calendar** that work without an AI conversation, and optional **voice** and **screen sharing**.
 
-The **[website](https://pcs-personalcontinuitysystem.github.io/PCS-site/)** shows all of it, with real screens and a Map demo you can try in your browser.
+<a href="https://pcs-personalcontinuitysystem.github.io/PCS-site/continuity-map.html"><img src="assets/readme/pcs-continuity-map-0.9.180.jpg" width="100%" alt="The PCS Continuity Map with the connection between Liv and Photography open. Themes such as The river, School projects and Stargazing sit in small constellations, and a side panel explains that both appear in 12 saved records and shows what was saved."></a>
+
+*The Continuity Map with one connection open: Liv and Photography appear together in 12 saved records, and the panel shows what you saved. Captured from the website's Map demo, which runs the PCS 0.9.180 Map on invented records, with no AI request. [Try it in your browser](https://pcs-personalcontinuitysystem.github.io/PCS-site/continuity-map.html).*
+
+The **[website](https://pcs-personalcontinuitysystem.github.io/PCS-site/)** shows all of it, with real screens and a guide to each part.
 
 ## Quick start
 
