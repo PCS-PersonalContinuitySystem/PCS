@@ -1,24 +1,23 @@
 <p align="center">
-  <a href="https://pcs-personalcontinuitysystem.github.io/PCS-site/"><img src="assets/readme/pcs-banner.png" width="100%" alt="PCS: A new AI shouldn't mean starting over. A free Windows app that keeps your AI conversations, memories and notes on your PC. Visit the PCS website."></a>
+  <a href="https://pcs-personalcontinuitysystem.github.io/PCS-site/"><img src="assets/readme/pcs-banner.png" width="100%" alt="PCS, Personal Continuity System. A new AI shouldn't mean starting over. A free Windows app that keeps your AI conversations, memories and notes on your PC. Visit the PCS website."></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/PCS-PersonalContinuitySystem/PCS/releases/download/v0.9.181/PCS-0.9.181-Windows-x64.zip"><img src="assets/readme/btn-download.png" height="56" alt="Download for Windows"></a>
+  <a href="https://github.com/PCS-PersonalContinuitySystem/PCS/releases/download/v.0.9.221/PCS-0.9.221-Windows-x64.zip"><img src="assets/readme/btn-download.png" height="56" alt="Download for Windows"></a>
   &nbsp;
   <a href="https://pcs-personalcontinuitysystem.github.io/PCS-site/"><img src="assets/readme/btn-website.png" height="56" alt="Visit the website"></a>
 </p>
 
 <p align="center">
   <a href="https://pcs-personalcontinuitysystem.github.io/PCS-site/getting-started.html"><img src="assets/readme/btn-setup.png" height="44" alt="Setup guide"></a>
-  <a href="https://pcs-personalcontinuitysystem.github.io/PCS-site/continuity-map.html"><img src="assets/readme/btn-map.png" height="44" alt="Map demo"></a>
   <a href="https://pcs-personalcontinuitysystem.github.io/PCS-site/memory-control.html"><img src="assets/readme/btn-memory.png" height="44" alt="How memory works"></a>
   <a href="https://pcs-personalcontinuitysystem.github.io/PCS-site/local-ai.html"><img src="assets/readme/btn-local.png" height="44" alt="Local AI"></a>
   <a href="https://pcs-personalcontinuitysystem.github.io/PCS-site/data-and-privacy.html"><img src="assets/readme/btn-privacy.png" height="44" alt="Data and privacy"></a>
   <a href="https://discord.com/invite/2ssCQhNgAN"><img src="assets/readme/btn-discord.png" height="44" alt="Discord"></a>
 </p>
 
-<p align="center"><b>PCS 0.9.181</b> · Windows x64 · Free and open source · Under active development<br>
-<a href="https://github.com/PCS-PersonalContinuitySystem/PCS/releases/tag/v0.9.181">What's new</a> · <a href="https://github.com/PCS-PersonalContinuitySystem/PCS/issues">Report a bug</a> · <a href="https://github.com/PCS-PersonalContinuitySystem/PCS/releases">All releases</a></p>
+<p align="center"><b>PCS 0.9.221</b> · Windows x64 · Free and open source · Under active development<br>
+<a href="https://github.com/PCS-PersonalContinuitySystem/PCS/releases/tag/v.0.9.221">What's new</a> · <a href="https://github.com/PCS-PersonalContinuitySystem/PCS/issues">Report a bug</a> · <a href="https://github.com/PCS-PersonalContinuitySystem/PCS/releases">All releases</a></p>
 
 ## The thread stays with you
 
@@ -30,27 +29,27 @@ It's a free Windows app that sits between you and the AI. Your conversations, th
 
 > On a Tuesday evening you talk with Claude about getting into astrophotography, and you settle on a first step: one familiar constellation, photographed with the camera you already own. You keep a stopping point and close PCS.
 >
-> Two weeks later you open PCS with a model running on your own PC. **Where you left off** is waiting: the stopping point, the memory behind it and an editable draft to pick the thread back up. You decide whether to send it.
+> Two weeks later you open PCS with a model running on your own PC. **Pick up where you left off** is waiting: the stopping point, the memory behind it and an editable draft to pick the thread back up. You decide whether to send it.
 
 **You stay in charge of what it remembers.** Every memory PCS writes links back to the words it came from, so you can read it, correct it in plain language or forget it. Saving a conversation and turning it into memories are separate choices, and a cloud model sees only what you allow it to use. AI-written memories can still miss or misread things, which is why every one of them is open to you.
 
-Around that, PCS gives you a **Continuity Map** of how your saved subjects connect, **reading, notebooks, Practice and a Calendar** that work without an AI conversation, and optional **voice** and **screen sharing**.
+Around that, PCS shows your memories as a **sky** you can explore, and gives you **a reading shelf, notebooks, Practice and a Calendar** that work without an AI conversation, plus optional **voice** and **screen sharing**.
 
-<a href="https://pcs-personalcontinuitysystem.github.io/PCS-site/continuity-map.html"><img src="assets/readme/pcs-continuity-map-0.9.180.jpg" width="100%" alt="The PCS Continuity Map with the connection between Liv and Photography open. Themes such as The river, School projects and Stargazing sit in small constellations, and a side panel explains that both appear in 12 saved records and shows what was saved."></a>
+<p><img src="assets/readme/pcs-continuity-sky-0.9.221.jpg" width="100%" alt="The PCS Continuity page. A dark sky of themes from saved memories with the Night-sky atlas constellation chosen: stars named Mara, Juniper Library, Pleiades, Night-sky atlas, Writing group, Sketching, Moon and Cassiopeia, joined by lines, with amber diamonds for PCS's own thoughts. The reader beside it lists the constellation's brightest stars and the memories behind them."></p>
 
-*The Continuity Map with one connection open: Liv and Photography appear together in 12 saved records, and the panel shows what you saved. Captured from the website's Map demo, which runs the PCS 0.9.180 Map on invented records, with no AI request. [Try it in your browser](https://pcs-personalcontinuitysystem.github.io/PCS-site/continuity-map.html).*
+*Continuity in PCS 0.9.221, with one constellation chosen. Each star is a theme from your saved memories, lines join themes that share a saved record, amber diamonds are PCS's own thoughts, and the reader shows the memories behind them. **Watch it grow** plays your sky forward from the first thing you saved. Shown with a made-up vault; looking at the sky makes no AI request.*
 
 The **[website](https://pcs-personalcontinuitysystem.github.io/PCS-site/)** shows all of it, with real screens and a guide to each part.
 
 ## Quick start
 
-1. Download **[PCS-0.9.181-Windows-x64.zip](https://github.com/PCS-PersonalContinuitySystem/PCS/releases/download/v0.9.181/PCS-0.9.181-Windows-x64.zip)** (42 MB) and extract the whole ZIP into a fresh writable folder.
-2. Open **Start PCS.exe**, choose **Get started** and follow Quick setup. Keep your vault passphrase safe: PCS cannot recover it.
-3. Choose **Get acquainted →** for a first conversation that PCS begins, or type a message and choose **Start & send**.
+1. Download **[PCS-0.9.221-Windows-x64.zip](https://github.com/PCS-PersonalContinuitySystem/PCS/releases/download/v.0.9.221/PCS-0.9.221-Windows-x64.zip)** (43 MB) and extract the whole ZIP into a fresh writable folder.
+2. Open **Start PCS.exe** and choose **Get started**. Setup is one page: create a vault passphrase, choose who you'll talk with and add its key, then choose **Finish and start talking →**. PCS starts your first conversation and says hello. Keep your vault passphrase safe: PCS cannot recover it.
+3. Next time, unlock your vault and choose **Start PCS**, or type a message and choose **Start & send**.
 
 Use **Quit PCS** when you finish; closing the browser tab alone can leave PCS running. The **[setup guide](https://pcs-personalcontinuitysystem.github.io/PCS-site/getting-started.html)** covers each connection, voice, screen sharing and what to do when you're stuck.
 
-**Upgrading?** Make an encrypted backup and quit PCS first, then follow **[Updating and restoring](https://pcs-personalcontinuitysystem.github.io/PCS-site/getting-started.html#upgrade)**. The **[release notes](https://github.com/PCS-PersonalContinuitySystem/PCS/releases/tag/v0.9.181)** list what changed and anything to check when coming from an older version.
+**Upgrading?** Make an encrypted backup and quit PCS first, then follow **[Updating and restoring](https://pcs-personalcontinuitysystem.github.io/PCS-site/getting-started.html#upgrade)**. The **[release notes](https://github.com/PCS-PersonalContinuitySystem/PCS/releases/tag/v.0.9.221)** list what changed and anything to check when coming from an older version.
 
 **Linux or Mac?** Older experimental builds are on the [0.9.114 release page](https://github.com/PCS-PersonalContinuitySystem/PCS/releases/tag/v0.9.114). They are archived experiments and lack the current Windows features.
 
@@ -58,13 +57,13 @@ Use **Quit PCS** when you finish; closing the browser tab alone can leave PCS ru
 
 - PCS has no subscription or paid tiers. Provider API charges, and any subscription you use for ChatGPT sign-in, are separate. Local models and speech packs are separate downloads.
 - Your saved records live in an encrypted vault on your PC. Cloud connections receive what their sharing controls allow; see **[Data and privacy](https://pcs-personalcontinuitysystem.github.io/PCS-site/data-and-privacy.html)**.
-- AI replies, memories, transcription and research can be wrong. Each release's notes say what was tested and what was not.
+- AI replies, memories, notes, transcription and research can be wrong, so check what matters to you.
 
 ## Feedback, source and license
 
 Share feedback through [GitHub Issues](https://github.com/PCS-PersonalContinuitySystem/PCS/issues) or [Discord](https://discord.com/invite/2ssCQhNgAN). Include your PCS version, connection and the steps that led to the problem, and remove keys, passphrases and personal records from anything you attach.
 
-This repository hosts project information and downloads. **[PCS-0.9.181-Source.zip](https://github.com/PCS-PersonalContinuitySystem/PCS/releases/download/v0.9.181/PCS-0.9.181-Source.zip)** contains the application source, tests and build tools; GitHub's automatic **Source code** archive contains only this download repository. Verify downloads with **[PCS-0.9.181-SHA256SUMS.txt](https://github.com/PCS-PersonalContinuitySystem/PCS/releases/download/v0.9.181/PCS-0.9.181-SHA256SUMS.txt)**.
+This repository hosts project information and downloads. **[PCS-0.9.221-Source.zip](https://github.com/PCS-PersonalContinuitySystem/PCS/releases/download/v.0.9.221/PCS-0.9.221-Source.zip)** contains the application source, tests and build tools; GitHub's automatic **Source code** archive contains only this download repository. Verify downloads with **[PCS-0.9.221-SHA256SUMS.txt](https://github.com/PCS-PersonalContinuitySystem/PCS/releases/download/v.0.9.221/PCS-0.9.221-SHA256SUMS.txt)**.
 
 PCS first-party code is licensed under **GPL-3.0-only**, without warranty. Third-party components keep their own terms: see [LICENSE](LICENSE), [COPYRIGHT](COPYRIGHT) and [third-party notices](THIRD_PARTY.md).
 
