@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/PCS-PersonalContinuitySystem/PCS/releases/download/v.0.9.221/PCS-0.9.221-Windows-x64.zip"><img src="assets/readme/btn-download.png" height="56" alt="Download for Windows"></a>
+  <a href="https://github.com/PCS-PersonalContinuitySystem/PCS/releases/latest"><img src="assets/readme/btn-download.png" height="56" alt="Download for Windows"></a>
   &nbsp;
   <a href="https://pcs-personalcontinuitysystem.github.io/PCS-site/"><img src="assets/readme/btn-website.png" height="56" alt="Visit the website"></a>
 </p>
@@ -16,8 +16,8 @@
   <a href="https://discord.com/invite/2ssCQhNgAN"><img src="assets/readme/btn-discord.png" height="44" alt="Discord"></a>
 </p>
 
-<p align="center"><b>PCS 0.9.221</b> · Windows x64 · Free and open source · Under active development<br>
-<a href="https://github.com/PCS-PersonalContinuitySystem/PCS/releases/tag/v.0.9.221">What's new</a> · <a href="https://github.com/PCS-PersonalContinuitySystem/PCS/issues">Report a bug</a> · <a href="https://github.com/PCS-PersonalContinuitySystem/PCS/releases">All releases</a></p>
+<p align="center"><b>PCS</b> · Windows x64 · Free and open source · Under active development<br>
+<a href="https://github.com/PCS-PersonalContinuitySystem/PCS/releases/latest">What's new</a> · <a href="https://github.com/PCS-PersonalContinuitySystem/PCS/issues">Report a bug</a> · <a href="https://github.com/PCS-PersonalContinuitySystem/PCS/releases">All releases</a></p>
 
 ## The thread stays with you
 
@@ -43,13 +43,13 @@ The **[website](https://pcs-personalcontinuitysystem.github.io/PCS-site/)** show
 
 ## Quick start
 
-1. Download **[PCS-0.9.221-Windows-x64.zip](https://github.com/PCS-PersonalContinuitySystem/PCS/releases/download/v.0.9.221/PCS-0.9.221-Windows-x64.zip)** (43 MB) and extract the whole ZIP into a fresh writable folder.
+1. Open the **[newest release](https://github.com/PCS-PersonalContinuitySystem/PCS/releases/latest)**, download the file ending in **-Windows-x64.zip** (about 43 MB) and extract the whole ZIP into a fresh writable folder.
 2. Open **Start PCS.exe** and choose **Get started**. Setup is one page: create a vault passphrase, choose who you'll talk with and add its key, then choose **Finish and start talking →**. PCS starts your first conversation and says hello. Keep your vault passphrase safe: PCS cannot recover it.
 3. Next time, unlock your vault and choose **Start PCS**, or type a message and choose **Start & send**.
 
 Use **Quit PCS** when you finish; closing the browser tab alone can leave PCS running. The **[setup guide](https://pcs-personalcontinuitysystem.github.io/PCS-site/getting-started.html)** covers each connection, voice, screen sharing and what to do when you're stuck.
 
-**Upgrading?** Make an encrypted backup and quit PCS first, then follow **[Updating and restoring](https://pcs-personalcontinuitysystem.github.io/PCS-site/getting-started.html#upgrade)**. The **[release notes](https://github.com/PCS-PersonalContinuitySystem/PCS/releases/tag/v.0.9.221)** list what changed and anything to check when coming from an older version.
+**Upgrading?** Make an encrypted backup and quit PCS first, then follow **[Updating and restoring](https://pcs-personalcontinuitysystem.github.io/PCS-site/getting-started.html#upgrade)**. The **[release notes](https://github.com/PCS-PersonalContinuitySystem/PCS/releases/latest)** list what changed and anything to check when coming from an older version.
 
 **Linux or Mac?** Older experimental builds are on the [0.9.114 release page](https://github.com/PCS-PersonalContinuitySystem/PCS/releases/tag/v0.9.114). They are archived experiments and lack the current Windows features.
 
@@ -63,7 +63,7 @@ Use **Quit PCS** when you finish; closing the browser tab alone can leave PCS ru
 
 Share feedback through [GitHub Issues](https://github.com/PCS-PersonalContinuitySystem/PCS/issues) or [Discord](https://discord.com/invite/2ssCQhNgAN). Include your PCS version, connection and the steps that led to the problem, and remove keys, passphrases and personal records from anything you attach.
 
-This repository hosts project information and downloads. **[PCS-0.9.221-Source.zip](https://github.com/PCS-PersonalContinuitySystem/PCS/releases/download/v.0.9.221/PCS-0.9.221-Source.zip)** contains the application source, tests and build tools; GitHub's automatic **Source code** archive contains only this download repository. Verify downloads with **[PCS-0.9.221-SHA256SUMS.txt](https://github.com/PCS-PersonalContinuitySystem/PCS/releases/download/v.0.9.221/PCS-0.9.221-SHA256SUMS.txt)**.
+This repository hosts project information and downloads. On the **[newest release](https://github.com/PCS-PersonalContinuitySystem/PCS/releases/latest)**, the file ending in **-Source.zip** contains the application source, tests and build tools; GitHub's automatic **Source code** archive contains only this download repository. Verify downloads with the file ending in **-SHA256SUMS.txt** on the same release.
 
 PCS first-party code is licensed under **GPL-3.0-only**, without warranty. Third-party components keep their own terms: see [LICENSE](LICENSE), [COPYRIGHT](COPYRIGHT) and [third-party notices](THIRD_PARTY.md).
 
