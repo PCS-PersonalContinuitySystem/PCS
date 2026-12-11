@@ -16,7 +16,7 @@
   <a href="https://discord.com/invite/2ssCQhNgAN"><img src="assets/readme/btn-discord.png" height="44" alt="Discord"></a>
 </p>
 
-<p align="center"><b>PCS</b> · Windows x64 · Free and open source · Under active development<br>
+<p align="center"><b>PCS</b> · Windows x64 · Free and open source<br>
 <a href="https://github.com/PCS-PersonalContinuitySystem/PCS/releases/latest">What's new</a> · <a href="https://github.com/PCS-PersonalContinuitySystem/PCS/issues">Report a bug</a> · <a href="https://github.com/PCS-PersonalContinuitySystem/PCS/releases">All releases</a></p>
 
 ## The thread stays with you
@@ -33,11 +33,11 @@ It's a free Windows app that sits between you and the AI. Your conversations, th
 
 **You stay in charge of what it remembers.** Every memory PCS writes links back to the words it came from, so you can read it, correct it in plain language or forget it. Saving a conversation and turning it into memories are separate choices, and a cloud model sees only what you allow it to use. AI-written memories can still miss or misread things, which is why every one of them is open to you.
 
-Around that, PCS shows your memories as a **sky** you can explore, and gives you **a reading shelf, notebooks, Practice and a Calendar** that work without an AI conversation, plus optional **voice** and **screen sharing**.
+Around that, PCS shows your memories as a **sky** you can explore, and gives you **a reading shelf with notes on your documents, notebooks, Practice and a Calendar** that work without an AI conversation, plus optional **voice** and **screen sharing**.
 
-<p><img src="assets/readme/pcs-continuity-sky-0.9.221.jpg" width="100%" alt="The PCS Continuity page. A dark sky of themes from saved memories with the Night-sky atlas constellation chosen: stars named Mara, Juniper Library, Pleiades, Night-sky atlas, Writing group, Sketching, Moon and Cassiopeia, joined by lines, with amber diamonds for PCS's own thoughts. The reader beside it lists the constellation's brightest stars and the memories behind them."></p>
+<p><img src="assets/readme/pcs-continuity-sky.jpg" width="100%" alt="The PCS Continuity page. A night sky of saved memories is grouped into named constellations: Ines, Astrophotography, Transit app, Balcony garden and, lit in the middle, Night-sky atlas, with stars named Mara, Juniper Library, Pleiades, Orion and Writing group. Beside the sky, the reader lists that constellation's brightest stars and three saved memories. Below, the Watch it grow bar with its Sound on button reads Today · 21 memories."></p>
 
-*Continuity in PCS 0.9.221, with one constellation chosen. Each star is a theme from your saved memories, lines join themes that share a saved record, amber diamonds are PCS's own thoughts, and the reader shows the memories behind them. **Watch it grow** plays your sky forward from the first thing you saved. Shown with a made-up vault; looking at the sky makes no AI request.*
+*The sky on the Continuity page. Each star is a theme from your saved memories, lines join themes that appear together in a saved record, and amber diamonds are PCS's own thoughts. Choose a star or a constellation, as here, and the reader shows the memories behind it. **Watch it grow** plays your sky forward from the first thing you saved. Shown with a made-up vault; looking at the sky makes no AI request.*
 
 The **[website](https://pcs-personalcontinuitysystem.github.io/PCS-site/)** shows all of it, with real screens and a guide to each part.
 
@@ -57,6 +57,7 @@ Use **Quit PCS** when you finish; closing the browser tab alone can leave PCS ru
 
 - PCS has no subscription or paid tiers. Provider API charges, and any subscription you use for ChatGPT sign-in, are separate. Local models and speech packs are separate downloads.
 - Your saved records live in an encrypted vault on your PC. Cloud connections receive what their sharing controls allow; see **[Data and privacy](https://pcs-personalcontinuitysystem.github.io/PCS-site/data-and-privacy.html)**.
+- **Export everything…** in Settings → **Backup & restore** saves your memories, conversations, notebooks, notes and more as plain text files in one ZIP that you can read without PCS. The ZIP is not encrypted, and it is not a backup: PCS cannot restore from it.
 - AI replies, memories, notes, transcription and research can be wrong, so check what matters to you.
 
 ## Feedback, source and license
